@@ -1,0 +1,150 @@
+/* --- Global Styles & Fonts --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* This is a direct URL to a high-quality, working image */
+    background-image: url('https://images.unsplash.com/photo-1500964757637-c85e8a162699?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1203&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+/* --- Form Wrapper & Glass Effect --- */
+.form-wrapper {
+    width: 420px;
+    background: rgba(255, 255, 255, 0.1); /* Semi-transparent background */
+    backdrop-filter: blur(10px); /* The "frost" effect */
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    color: #fff;
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+
+.form-wrapper h1 {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* --- Input Fields with Icons --- */
+.input-container {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 20px 0;
+}
+
+.input-container input {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 40px;
+    font-size: 16px;
+    color: #fff;
+    padding: 0 20px 0 45px; /* Space for the icon */
+}
+
+/* Style for placeholder text */
+.input-container input::placeholder {
+    color: #eee;
+}
+
+.input-container i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+
+/* --- Options & Links --- */
+.options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14.5px;
+    margin: -10px 0 15px;
+}
+
+.options a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.options a:hover {
+    text-decoration: underline;
+}
+
+/* --- Submit Button --- */
+.submit-btn {
+    width: 100%;
+    height: 45px;
+    background: #fff;
+    border: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+}
+
+.submit-btn:hover {
+    background-color: #f0f0f0;
+}
+
+/* --- Login Link --- */
+.login-link {
+    font-size: 14.5px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.login-link p a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-link p a:hover {
+    text-decoration: underline;
+}
+/* --- Add these styles to your existing style.css file --- */
+
+/* --- Validation Styles --- */
+.input-container .error-message {
+    color: #ff3860; /* Red for errors */
+    font-size: 12px;
+    position: absolute;
+    bottom: -18px;
+    left: 5px;
+}
+
+/* Style for input fields with an error */
+.input-container.error input {
+    border-color: #ff3860; /* Red border */
+}
+
+/* Style for input fields with success */
+.input-container.success input {
+    border-color: #28a745; /* Green border */
+}
+
+/* --- You can also add a success icon --- */
+.input-container.success i {
+    color: #28a745;
+}
+
+/* --- And an error icon --- */
+.input-container.error i {
+    color: #ff3860;
+}
